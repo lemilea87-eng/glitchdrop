@@ -24,6 +24,9 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 ├── deals/
 │   ├── lg-instaview-gsxe81pybe-uk-price-error.html
 │   └── samsung-odyssey-g8-27-5k-dual-mode.html
+├── images/
+│   ├── lg-gsxe81pybe.webp              # LG fridge (transparent, John Lewis product image)
+│   └── samsung-odyssey-g8-5k.jpg        # Samsung Odyssey G8 (9to5Toys / Samsung)
 ├── robots.txt
 ├── sitemap.xml
 ├── wrangler.jsonc              # Cloudflare Workers Static Assets config
@@ -59,12 +62,23 @@ The repository ships `wrangler.jsonc`:
 
 Deploy with `npx wrangler deploy` (Cloudflare dashboard *Workers & Pages → Create* can also connect the repo directly).
 
+## Home page features
+
+- **Card / List view toggle** — persisted in `localStorage` (`glitchdrop-view`).
+- **Sort** — Latest (default), Biggest Discount %, Biggest Savings (`data-savings-usd`), Price: Low to High (`data-price-usd`).
+- **Category chips** — All, Price Errors, PC & Tech, Monitors, Appliances (matched against space-separated `data-category` tokens, also via `?filter=`).
+- **Region filter** — All Regions, US, UK, EU, AU (`data-region`).
+- **Live search** — product, brand, retailer and keywords (`data-search` + card text).
+- **Empty state** with a Reset filters button.
+
 ## Adding a new deal
 
-1. Create `deals/<slug>.html` (copy an existing deal page for structure).
-2. Add a matching card to `index.html` with a `data-categories` value (`price-errors`, `tech`, `appliances`).
-3. Add the URL to `sitemap.xml`.
-4. Commit — Cloudflare redeploys automatically.
+1. Save the product photo to `images/` (local file, ~900–1200px wide; `.webp` or `.jpg`) and copy the image credit into the page caption.
+2. Create `deals/<slug>.html` (copy an existing deal page for structure) and keep the `<!-- AFFILIATE_SCRIPT_SLOT ... -->` comment right before the footer.
+3. Add a matching card to `index.html` with the standard `data-*` attributes: `data-category` (`price-errors`, `pc-tech`, `monitors`, `appliances` — space-separated if several), `data-region` (`uk`, `us`, `eu`, `au`), `data-discount`, `data-savings`, `data-savings-usd`, `data-price`, `data-price-usd`, `data-date`, `data-search`.
+4. Outbound retailer links carry `data-deal-link="true" rel="nofollow sponsored noopener noreferrer"` so an affiliate script pasted into the slot can rewrite them.
+5. Add the URL to `sitemap.xml`.
+6. Commit — Cloudflare redeploys automatically.
 
 ## Notes
 

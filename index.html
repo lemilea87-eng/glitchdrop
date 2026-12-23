@@ -30,7 +30,8 @@
       <nav class="nav" aria-label="Main navigation">
         <a href="index.html" aria-current="page">All Deals</a>
         <a href="index.html?filter=price-errors">Price Errors</a>
-        <a href="index.html?filter=tech">Tech</a>
+        <a href="index.html?filter=pc-tech">PC &amp; Tech</a>
+        <a href="index.html?filter=monitors">Monitors</a>
         <a href="index.html?filter=appliances">Appliances</a>
         <a href="about.html">About</a>
       </nav>
@@ -39,67 +40,171 @@
 
   <main id="main">
     <section class="hero">
-      <div class="container">
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Deal radar · Checked 23 December 2026</p>
-        <h1>Global Price Errors &amp; Deep Tech Drops</h1>
-        <p class="hero-sub">We track public deal feeds from the US, UK, EU and Australia, then check the numbers ourselves. Only deals we can verify make this page — including the ones that look too good to be true.</p>
-        <div class="filters" role="group" aria-label="Filter deals by category">
-          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All Deals</button>
-          <button class="filter-btn" type="button" data-filter="price-errors" aria-pressed="false">Price Errors</button>
-          <button class="filter-btn" type="button" data-filter="tech" aria-pressed="false">Tech</button>
-          <button class="filter-btn" type="button" data-filter="appliances" aria-pressed="false">Appliances</button>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Deal radar · Checked 23 December 2026</p>
+          <h1>Global Price Errors &amp; Deep Tech Drops</h1>
+          <p class="hero-sub">We track public deal feeds from the US, UK, EU and Australia, then check the numbers ourselves. Only deals we can verify make this page.</p>
+        </div>
+        <div class="hero-stats" aria-label="Deal radar summary">
+          <div class="stat"><strong>2</strong><span>live deals</span></div>
+          <div class="stat"><strong>7</strong><span>public feeds</span></div>
+          <div class="stat"><strong>23 Dec</strong><span>last checked</span></div>
         </div>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="latest-deals">
+    <section class="deals-section" aria-labelledby="latest-deals">
       <div class="container">
+        <div class="toolbar" aria-label="Filter, sort and search deals">
+          <div class="toolbar-row">
+            <div class="filters" role="group" aria-label="Filter deals by category">
+              <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter-btn" type="button" data-filter="price-errors" aria-pressed="false">Price Errors</button>
+              <button class="filter-btn" type="button" data-filter="pc-tech" aria-pressed="false">PC &amp; Tech</button>
+              <button class="filter-btn" type="button" data-filter="monitors" aria-pressed="false">Monitors</button>
+              <button class="filter-btn" type="button" data-filter="appliances" aria-pressed="false">Appliances</button>
+            </div>
+          </div>
+          <div class="toolbar-row">
+            <label class="search-box">
+              <span class="sr-only">Search deals</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.75" cy="8.75" r="5.25" stroke="currentColor" stroke-width="1.8"/><path d="m12.75 12.75 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <input type="search" id="search-input" placeholder="Search deals — brand, product, retailer…" autocomplete="off">
+            </label>
+            <label class="select-box">
+              <span class="sr-only">Region</span>
+              <select id="region-select" aria-label="Filter by region">
+                <option value="all">All Regions</option>
+                <option value="us">US</option>
+                <option value="uk">UK</option>
+                <option value="eu">EU</option>
+                <option value="au">AU</option>
+              </select>
+            </label>
+            <label class="select-box">
+              <span class="sr-only">Sort by</span>
+              <select id="sort-select" aria-label="Sort deals">
+                <option value="latest">Latest</option>
+                <option value="discount">Biggest Discount %</option>
+                <option value="savings">Biggest Savings</option>
+                <option value="price">Price: Low to High</option>
+              </select>
+            </label>
+            <div class="view-toggle" role="group" aria-label="View layout">
+              <button class="view-btn is-active" type="button" data-view="grid" aria-pressed="true" aria-label="Card view" title="Card view">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="2.5" width="6" height="6" rx="1.5" fill="currentColor"/><rect x="11.5" y="2.5" width="6" height="6" rx="1.5" fill="currentColor"/><rect x="2.5" y="11.5" width="6" height="6" rx="1.5" fill="currentColor"/><rect x="11.5" y="11.5" width="6" height="6" rx="1.5" fill="currentColor"/></svg>
+              </button>
+              <button class="view-btn" type="button" data-view="list" aria-pressed="false" aria-label="List view" title="List view">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="3.75" width="3" height="3" rx="1" fill="currentColor"/><rect x="7.5" y="4.5" width="10" height="1.5" rx=".75" fill="currentColor"/><rect x="2.5" y="8.5" width="3" height="3" rx="1" fill="currentColor"/><rect x="7.5" y="9.25" width="10" height="1.5" rx=".75" fill="currentColor"/><rect x="2.5" y="13.25" width="3" height="3" rx="1" fill="currentColor"/><rect x="7.5" y="14" width="10" height="1.5" rx=".75" fill="currentColor"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
         <div class="section-head">
           <h2 id="latest-deals">Latest verified deals</h2>
           <p class="results-count" id="results-count" aria-live="polite">Showing 2 of 2 deals</p>
         </div>
 
+        <!--
+          Deal card data attributes (all cards share the same structure):
+            data-category     space-separated tokens: price-errors | pc-tech | monitors | appliances
+            data-region       uk | us | eu | au
+            data-discount     discount % as a number (for "Biggest Discount %")
+            data-savings      saving in the deal currency (display/reference)
+            data-savings-usd  rough USD equivalent of the saving (for "Biggest Savings")
+            data-price        deal price in the deal currency
+            data-price-usd    rough USD equivalent of the price (for "Price: Low to High")
+            data-date         ISO date the deal was verified (for "Latest")
+            data-search       extra search keywords (brand, retailer, model, aliases)
+        -->
         <div class="deal-grid" id="deal-grid">
-          <article class="deal-card" data-categories="price-errors appliances">
-            <div class="card-top">
-              <span class="badge badge-error">Price Error</span>
-              <span class="badge badge-region">UK Only</span>
-            </div>
-            <p class="card-kicker">John Lewis &amp; Partners · United Kingdom</p>
-            <h3 class="card-title"><a href="deals/lg-instaview-gsxe81pybe-uk-price-error.html">LG InstaView GSXE81PYBE 628L Fridge Freezer</a></h3>
-            <p class="card-excerpt">A 628-litre InstaView American fridge freezer at £599 while eight UK retailers — including John Lewis's own list price — have it at £1,599. Almost certainly a pricing error.</p>
-            <div class="price-row">
-              <span class="price-now">£599</span>
-              <span class="price-was">£1,599</span>
-              <span class="price-save">Save £1,000 · −63%</span>
-            </div>
-            <div class="card-foot">
-              <span>Verified 23 Dec 2026</span>
-              <a class="card-link" href="deals/lg-instaview-gsxe81pybe-uk-price-error.html">Read the full deal →</a>
+          <article class="deal-card"
+            data-category="price-errors appliances"
+            data-region="uk"
+            data-discount="62.5"
+            data-savings="1000"
+            data-savings-usd="1270"
+            data-price="599"
+            data-price-usd="760"
+            data-date="2026-12-23"
+            data-search="LG InstaView GSXE81PYBE 628L fridge freezer silver American John Lewis UK price error appliances">
+            <a class="card-media" href="deals/lg-instaview-gsxe81pybe-uk-price-error.html" tabindex="-1" aria-hidden="true">
+              <img src="images/lg-gsxe81pybe.webp" alt="" width="900" height="1200" decoding="async">
+              <span class="discount-badge">−63%</span>
+            </a>
+            <div class="card-body">
+              <div class="card-main">
+                <div class="card-top">
+                  <span class="badge badge-error">Price Error</span>
+                  <span class="badge badge-region">UK Only</span>
+                </div>
+                <p class="card-kicker">John Lewis &amp; Partners · United Kingdom</p>
+                <h3 class="card-title"><a href="deals/lg-instaview-gsxe81pybe-uk-price-error.html">LG InstaView GSXE81PYBE 628L Fridge Freezer</a></h3>
+                <p class="card-points">Price error · 8 UK stores at £1,599 · UK-only delivery</p>
+                <p class="card-excerpt">A 628-litre InstaView American fridge freezer at £599 while eight UK retailers — including John Lewis's own list price — have it at £1,599.</p>
+              </div>
+              <div class="card-price">
+                <div class="price-row">
+                  <span class="price-now">£599</span>
+                  <span class="price-was">£1,599</span>
+                </div>
+                <span class="price-save">Save £1,000 · −63%</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-deal" href="https://www.johnlewis.com/instaview-gsxe81pybe-freestanding-60-40-non-plumbed-american-fridge-freezer-silver/p115754004" data-deal-link="true" rel="nofollow sponsored noopener noreferrer" target="_blank">View Deal →</a>
+                <a class="card-link" href="deals/lg-instaview-gsxe81pybe-uk-price-error.html">Read Breakdown</a>
+              </div>
+              <p class="card-foot-note">Verified 23 Dec 2026</p>
             </div>
           </article>
 
-          <article class="deal-card" data-categories="tech">
-            <div class="card-top">
-              <span class="badge badge-tech">Tech Drop</span>
-              <span class="badge badge-region">US</span>
-            </div>
-            <p class="card-kicker">Amazon (US) · via 9to5Toys</p>
-            <h3 class="card-title"><a href="deals/samsung-odyssey-g8-27-5k-dual-mode.html">Samsung 27-inch 5K Dual-Mode Odyssey G8 Gaming Monitor</a></h3>
-            <p class="card-excerpt">The G80HF switches between 5K at 180Hz and QHD at 360Hz. At $499.99 shipped it is $450 off its $950 regular price — within $20 of its Black Friday low.</p>
-            <div class="price-row">
-              <span class="price-now">$500</span>
-              <span class="price-was">$950</span>
-              <span class="price-save">Save $450 · ~47% off</span>
-            </div>
-            <div class="card-foot">
-              <span>Verified 23 Dec 2026</span>
-              <a class="card-link" href="deals/samsung-odyssey-g8-27-5k-dual-mode.html">Read the full deal →</a>
+          <article class="deal-card"
+            data-category="pc-tech monitors"
+            data-region="us"
+            data-discount="47.4"
+            data-savings="450"
+            data-savings-usd="450"
+            data-price="499.99"
+            data-price-usd="500"
+            data-date="2026-12-23"
+            data-search="Samsung 27-inch 5K Dual-Mode Odyssey G8 G80HF gaming monitor Amazon US tech PC monitors 180Hz 360Hz HDR10+">
+            <a class="card-media" href="deals/samsung-odyssey-g8-27-5k-dual-mode.html" tabindex="-1" aria-hidden="true">
+              <img src="images/samsung-odyssey-g8-5k.jpg" alt="" width="1200" height="600" decoding="async">
+              <span class="discount-badge tech">−47%</span>
+            </a>
+            <div class="card-body">
+              <div class="card-main">
+                <div class="card-top">
+                  <span class="badge badge-tech">Tech Drop</span>
+                  <span class="badge badge-region">US</span>
+                </div>
+                <p class="card-kicker">Amazon (US) · via 9to5Toys</p>
+                <h3 class="card-title"><a href="deals/samsung-odyssey-g8-27-5k-dual-mode.html">Samsung 27" 5K Dual-Mode Odyssey G8 (G80HF)</a></h3>
+                <p class="card-points">Near all-time low · 5K@180Hz / QHD@360Hz</p>
+                <p class="card-excerpt">The G80HF switches between 5K at 180Hz and QHD at 360Hz. At $499.99 shipped it is $450 off its $950 regular price.</p>
+              </div>
+              <div class="card-price">
+                <div class="price-row">
+                  <span class="price-now">$500</span>
+                  <span class="price-was">$950</span>
+                </div>
+                <span class="price-save">Save $450 · −47%</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-deal tech" href="https://www.amazon.com/dp/B0GWFXV9KD" data-deal-link="true" rel="nofollow sponsored noopener noreferrer" target="_blank">View Deal →</a>
+                <a class="card-link" href="deals/samsung-odyssey-g8-27-5k-dual-mode.html">Read Breakdown</a>
+              </div>
+              <p class="card-foot-note">Verified 23 Dec 2026</p>
             </div>
           </article>
         </div>
 
-        <p class="empty-state" id="empty-state" hidden>No deals in this category right now. Switch back to <strong>All Deals</strong> to see everything we have verified.</p>
+        <div class="empty-state" id="empty-state" hidden>
+          <p>No matching deals — try clearing filters.</p>
+          <button class="btn btn-ghost" type="button" id="reset-filters">Reset filters</button>
+        </div>
       </div>
     </section>
 
@@ -129,6 +234,8 @@
     </section>
   </main>
 
+  <!-- AFFILIATE_SCRIPT_SLOT: paste Skimlinks or Sovrn Commerce snippet here -->
+
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
@@ -157,46 +264,161 @@
 
   <script>
     (function () {
-      var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+      var grid = document.getElementById('deal-grid');
       var cards = Array.prototype.slice.call(document.querySelectorAll('.deal-card'));
+      var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+      var viewButtons = Array.prototype.slice.call(document.querySelectorAll('.view-btn'));
+      var regionSelect = document.getElementById('region-select');
+      var sortSelect = document.getElementById('sort-select');
+      var searchInput = document.getElementById('search-input');
       var count = document.getElementById('results-count');
       var empty = document.getElementById('empty-state');
-      var labels = { all: 'All Deals', 'price-errors': 'Price Errors', tech: 'Tech', appliances: 'Appliances' };
-      var valid = Object.keys(labels);
+      var resetBtn = document.getElementById('reset-filters');
+      var VIEW_KEY = 'glitchdrop-view';
+      var LABELS = {
+        'all': 'All Deals',
+        'price-errors': 'Price Errors',
+        'pc-tech': 'PC & Tech',
+        'monitors': 'Monitors',
+        'appliances': 'Appliances'
+      };
+      var state = { category: 'all', region: 'all', sort: 'latest', query: '', view: 'grid' };
 
-      function apply(filter, updateUrl) {
-        if (valid.indexOf(filter) === -1) filter = 'all';
+      function normalizeCategory(value) {
+        if (!value) return 'all';
+        if (value === 'tech') value = 'pc-tech';
+        return Object.prototype.hasOwnProperty.call(LABELS, value) ? value : 'all';
+      }
+
+      function cardNumber(card, attr) {
+        var value = parseFloat(card.getAttribute(attr));
+        return isNaN(value) ? 0 : value;
+      }
+
+      function cardMatches(card) {
+        var cats = (card.getAttribute('data-category') || '').toLowerCase().split(/\s+/);
+        if (state.category !== 'all' && cats.indexOf(state.category) === -1) return false;
+        var region = (card.getAttribute('data-region') || '').toLowerCase();
+        if (state.region !== 'all' && region !== state.region) return false;
+        if (state.query) {
+          var haystack = ((card.getAttribute('data-search') || '') + ' ' + card.textContent).toLowerCase();
+          var tokens = state.query.split(/\s+/).filter(Boolean);
+          for (var i = 0; i < tokens.length; i++) {
+            if (haystack.indexOf(tokens[i]) === -1) return false;
+          }
+        }
+        return true;
+      }
+
+      function sortCards() {
+        var ordered = cards.map(function (card, index) {
+          return { card: card, index: index };
+        });
+        ordered.sort(function (a, b) {
+          var result = 0;
+          if (state.sort === 'discount') {
+            result = cardNumber(b.card, 'data-discount') - cardNumber(a.card, 'data-discount');
+          } else if (state.sort === 'savings') {
+            result = cardNumber(b.card, 'data-savings-usd') - cardNumber(a.card, 'data-savings-usd');
+          } else if (state.sort === 'price') {
+            result = cardNumber(a.card, 'data-price-usd') - cardNumber(b.card, 'data-price-usd');
+          } else {
+            var dateA = a.card.getAttribute('data-date') || '';
+            var dateB = b.card.getAttribute('data-date') || '';
+            result = dateB.localeCompare(dateA);
+          }
+          if (result === 0) result = a.index - b.index;
+          return result;
+        });
+        ordered.forEach(function (item) {
+          grid.appendChild(item.card);
+        });
+      }
+
+      function apply(updateUrl) {
+        sortCards();
         var shown = 0;
         cards.forEach(function (card) {
-          var cats = (card.getAttribute('data-categories') || '').split(/\s+/);
-          var show = filter === 'all' || cats.indexOf(filter) !== -1;
+          var show = cardMatches(card);
           card.hidden = !show;
           if (show) shown += 1;
         });
-        buttons.forEach(function (b) {
-          var on = b.getAttribute('data-filter') === filter;
-          b.classList.toggle('is-active', on);
-          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        filterButtons.forEach(function (button) {
+          var on = button.getAttribute('data-filter') === state.category;
+          button.classList.toggle('is-active', on);
+          button.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
         count.textContent = 'Showing ' + shown + ' of ' + cards.length + ' deals' +
-          (filter === 'all' ? '' : ' · ' + labels[filter]);
+          (state.category === 'all' ? '' : ' · ' + LABELS[state.category]);
         empty.hidden = shown !== 0;
+        grid.hidden = shown === 0;
         if (updateUrl && window.history && history.replaceState) {
           var url = new URL(window.location.href);
-          if (filter === 'all') url.searchParams.delete('filter');
-          else url.searchParams.set('filter', filter);
+          if (state.category === 'all') url.searchParams.delete('filter');
+          else url.searchParams.set('filter', state.category);
           history.replaceState(null, '', url.toString());
         }
       }
 
-      buttons.forEach(function (b) {
-        b.addEventListener('click', function () {
-          apply(b.getAttribute('data-filter'), true);
+      function setView(view, save) {
+        state.view = view === 'list' ? 'list' : 'grid';
+        grid.classList.toggle('view-list', state.view === 'list');
+        viewButtons.forEach(function (button) {
+          var on = button.getAttribute('data-view') === state.view;
+          button.classList.toggle('is-active', on);
+          button.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        if (save) {
+          try { localStorage.setItem(VIEW_KEY, state.view); } catch (e) {}
+        }
+      }
+
+      filterButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          state.category = normalizeCategory(button.getAttribute('data-filter'));
+          apply(true);
         });
       });
 
-      var initial = new URLSearchParams(window.location.search).get('filter');
-      apply(initial || 'all', false);
+      regionSelect.addEventListener('change', function () {
+        state.region = regionSelect.value;
+        apply(false);
+      });
+
+      sortSelect.addEventListener('change', function () {
+        state.sort = sortSelect.value;
+        apply(false);
+      });
+
+      searchInput.addEventListener('input', function () {
+        state.query = searchInput.value.trim().toLowerCase();
+        apply(false);
+      });
+
+      viewButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          setView(button.getAttribute('data-view'), true);
+        });
+      });
+
+      resetBtn.addEventListener('click', function () {
+        state.category = 'all';
+        state.region = 'all';
+        state.sort = 'latest';
+        state.query = '';
+        regionSelect.value = 'all';
+        sortSelect.value = 'latest';
+        searchInput.value = '';
+        apply(true);
+      });
+
+      var savedView = null;
+      try { savedView = localStorage.getItem(VIEW_KEY); } catch (e) {}
+      setView(savedView === 'list' ? 'list' : 'grid', false);
+
+      var initialCategory = normalizeCategory(new URLSearchParams(window.location.search).get('filter'));
+      state.category = initialCategory;
+      apply(false);
     })();
   </script>
 </body>
