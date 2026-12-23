@@ -1,0 +1,10 @@
+{
+  // GlitchDrop — static site (no build step).
+  // Works for Cloudflare Workers Static Assets (`npx wrangler deploy`)
+  // and Cloudflare Pages (build command: none, output directory: .).
+  "name": "glitchdrop",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  }
+}
