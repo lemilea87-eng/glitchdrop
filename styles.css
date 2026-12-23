@@ -907,6 +907,74 @@ a:hover {
 }
 
 /* --------------------------------------------------------------------------
+   Expired deals (EXPIRED badge, dimmed cards, ended deal pages)
+   -------------------------------------------------------------------------- */
+
+.badge-expired {
+  background: var(--ink-soft);
+  color: var(--bg-elev);
+  border: 1px solid var(--ink-soft);
+  letter-spacing: 0.1em;
+}
+
+.deal-card[data-status="expired"] {
+  background: var(--bg-elev);
+  border-style: dashed;
+  box-shadow: var(--shadow-sm);
+}
+
+.deal-card[data-status="expired"]:hover {
+  transform: none;
+  border-color: var(--line);
+}
+
+.deal-card[data-status="expired"] .card-media img,
+.deal-card[data-status="expired"] .discount-badge,
+.deal-card[data-status="expired"] .card-price,
+.deal-card[data-status="expired"] .card-excerpt,
+.deal-card[data-status="expired"] .card-points,
+.deal-card[data-status="expired"] .card-kicker {
+  opacity: 0.5;
+  filter: grayscale(0.7);
+}
+
+.deal-card[data-status="expired"] .card-title {
+  color: var(--muted);
+}
+
+.deal-card[data-status="expired"] .price-now {
+  text-decoration: line-through;
+}
+
+.deal-card[data-status="expired"] .price-save {
+  background: var(--neutral-soft);
+  color: var(--muted);
+}
+
+.btn-deal[aria-disabled="true"] {
+  background: var(--muted);
+  border-color: var(--muted);
+  color: var(--bg-elev);
+  box-shadow: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+.price-box.expired {
+  border-left-color: var(--muted);
+}
+
+.price-box.expired .big,
+.price-box.expired .save {
+  color: var(--muted);
+}
+
+.price-note.expired {
+  background: var(--bg-elev);
+  border-color: var(--line-strong);
+}
+
+/* --------------------------------------------------------------------------
    Empty state
    -------------------------------------------------------------------------- */
 
