@@ -1898,3 +1898,77 @@ a:hover {
     animation: none !important;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Guides strip (home)
+   -------------------------------------------------------------------------- */
+
+.guides-section {
+  padding: 8px 0 0;
+  scroll-margin-top: 70px;
+}
+
+.guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.guide-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  text-decoration: none;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.guide-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--line-strong);
+}
+
+.guide-card .method-step {
+  margin: 0;
+}
+
+.guide-card h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+
+.guide-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.guide-card .guide-cta {
+  margin-top: auto;
+  padding-top: 4px;
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--ink);
+}
+
+/* Comparison table with a column header row (guide pages) */
+
+.spec-table.compare-3 thead th {
+  width: auto;
+  background: var(--bg-elev);
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.spec-table.compare-3 th[scope="row"] {
+  width: 24%;
+}
