@@ -2079,3 +2079,127 @@ a:hover {
     white-space: normal;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Save / bookmark toggle + "Ending soon" badge (home cards)
+   -------------------------------------------------------------------------- */
+
+.save-btn {
+  appearance: none;
+  margin: -3px 0 -3px auto;
+  width: 30px;
+  height: 30px;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--bg-elev);
+  color: var(--muted);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.save-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+.save-btn svg path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+}
+
+.save-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.save-btn:focus-visible {
+  outline: 3px solid var(--tech);
+  outline-offset: 2px;
+}
+
+.save-btn[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.save-btn[aria-pressed="true"] svg path {
+  fill: currentColor;
+}
+
+.deal-grid.view-list .save-btn {
+  width: 26px;
+  height: 26px;
+  margin-top: -2px;
+  margin-bottom: -2px;
+}
+
+.deal-grid.view-list .save-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+.badge-ending {
+  gap: 4px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border: 1px solid var(--accent);
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+.badge-ending svg {
+  width: 11px;
+  height: 11px;
+  flex: none;
+}
+
+/* --------------------------------------------------------------------------
+   FAQ section (guide pages)
+   -------------------------------------------------------------------------- */
+
+.faq-list {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 18px;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+
+.faq-item h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 6px;
+  font-size: 0.98rem;
+  line-height: 1.35;
+}
+
+.faq-item h3::before {
+  content: "Q";
+  flex: none;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.faq-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}

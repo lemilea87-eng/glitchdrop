@@ -12,9 +12,16 @@
   <meta property="og:title" content="GlitchDrop — Global Price Errors &amp; Deep Tech Drops">
   <meta property="og:description" content="Verified price errors and deep tech drops from public deal feeds in the US, UK, EU and Australia.">
   <meta property="og:url" content="https://deals.lemilealab.cloud/">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://deals.lemilealab.cloud/images/og-glitchdrop.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="GlitchDrop — Verified Price Errors &amp; Deep Tech Drops">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GlitchDrop — Global Price Errors &amp; Deep Tech Drops">
+  <meta name="twitter:description" content="Verified price errors and deep tech drops from public deal feeds in the US, UK, EU and Australia.">
+  <meta name="twitter:image" content="https://deals.lemilealab.cloud/images/og-glitchdrop.png">
   <meta name="theme-color" content="#121417">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121417'/%3E%3Cpath d='M36 8 16 36h13l-3 20 22-30H34l2-18z' fill='%23ff5a36'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -65,6 +72,7 @@
               <button class="filter-btn" type="button" data-filter="pc-tech" aria-pressed="false">PC &amp; Tech</button>
               <button class="filter-btn" type="button" data-filter="monitors" aria-pressed="false">Monitors</button>
               <button class="filter-btn" type="button" data-filter="appliances" aria-pressed="false">Appliances</button>
+              <button class="filter-btn filter-btn-saved" type="button" data-filter="saved" aria-pressed="false">Saved (<span id="saved-count">0</span>)</button>
             </div>
           </div>
           <div class="toolbar-row">
@@ -122,6 +130,7 @@
         -->
         <div class="deal-grid" id="deal-grid">
           <article class="deal-card"
+            data-slug="beats-solo-4-very-uk"
             data-status="live"
             data-category="pc-tech"
             data-region="uk"
@@ -141,6 +150,9 @@
                 <div class="card-top">
                   <span class="badge badge-tech">Tech Drop</span>
                   <span class="badge badge-region">UK Only</span>
+                  <button class="save-btn" type="button" data-save-slug="beats-solo-4-very-uk" data-save-name="Beats Solo 4 On-Ear Wireless Headphones" aria-pressed="false" aria-label="Save Beats Solo 4 On-Ear Wireless Headphones to saved deals" title="Save to your list">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.25h9a1 1 0 0 1 1 1v12.4a.5.5 0 0 1-.8.4L10 13.7l-4.7 3.35a.5.5 0 0 1-.8-.4V4.25a1 1 0 0 1 1-1Z"/></svg>
+                  </button>
                 </div>
                 <p class="card-kicker">Very (UK) · via HotUKDeals</p>
                 <h3 class="card-title"><a href="/deals/beats-solo-4-very-uk">Beats Solo 4 On-Ear Wireless Headphones</a></h3>
@@ -163,6 +175,7 @@
           </article>
 
           <article class="deal-card"
+            data-slug="google-nest-wifi-pro-6e-best-buy"
             data-category="pc-tech"
             data-region="us"
             data-discount="65"
@@ -180,7 +193,14 @@
               <div class="card-main">
                 <div class="card-top">
                   <span class="badge badge-tech">Tech Drop</span>
+                  <span class="badge badge-ending" title="Best Buy 48-Hour Flash Sale ends 24 December 2026">
+                    <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><circle cx="6" cy="6" r="4.6" stroke="currentColor" stroke-width="1.4"/><path d="M6 3.4V6l1.8 1.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    Ending soon · Ends 24 Dec
+                  </span>
                   <span class="badge badge-region">US</span>
+                  <button class="save-btn" type="button" data-save-slug="google-nest-wifi-pro-6e-best-buy" data-save-name="Google Nest Wifi Pro 6E Mesh Router" aria-pressed="false" aria-label="Save Google Nest Wifi Pro 6E Mesh Router to saved deals" title="Save to your list">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.25h9a1 1 0 0 1 1 1v12.4a.5.5 0 0 1-.8.4L10 13.7l-4.7 3.35a.5.5 0 0 1-.8-.4V4.25a1 1 0 0 1 1-1Z"/></svg>
+                  </button>
                 </div>
                 <p class="card-kicker">Best Buy (US) · via Slickdeals</p>
                 <h3 class="card-title"><a href="/deals/google-nest-wifi-pro-6e-best-buy">Google Nest Wifi Pro 6E (AXE5400) Mesh Router — Linen</a></h3>
@@ -203,6 +223,7 @@
           </article>
 
           <article class="deal-card"
+            data-slug="lg-instaview-gsxe81pybe-uk-price-error"
             data-status="expired"
             data-category="price-errors appliances"
             data-region="uk"
@@ -223,6 +244,9 @@
                   <span class="badge badge-expired">Expired</span>
                   <span class="badge badge-error">Price Error</span>
                   <span class="badge badge-region">UK Only</span>
+                  <button class="save-btn" type="button" data-save-slug="lg-instaview-gsxe81pybe-uk-price-error" data-save-name="LG InstaView GSXE81PYBE 628L Fridge Freezer" aria-pressed="false" aria-label="Save LG InstaView GSXE81PYBE 628L Fridge Freezer to saved deals" title="Save to your list">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.25h9a1 1 0 0 1 1 1v12.4a.5.5 0 0 1-.8.4L10 13.7l-4.7 3.35a.5.5 0 0 1-.8-.4V4.25a1 1 0 0 1 1-1Z"/></svg>
+                  </button>
                 </div>
                 <p class="card-kicker">John Lewis &amp; Partners · United Kingdom</p>
                 <h3 class="card-title"><a href="/deals/lg-instaview-gsxe81pybe-uk-price-error">LG InstaView GSXE81PYBE 628L Fridge Freezer</a></h3>
@@ -245,6 +269,7 @@
           </article>
 
           <article class="deal-card"
+            data-slug="samsung-odyssey-g8-27-5k-dual-mode"
             data-category="pc-tech monitors"
             data-region="us"
             data-discount="47.4"
@@ -263,6 +288,9 @@
                 <div class="card-top">
                   <span class="badge badge-tech">Tech Drop</span>
                   <span class="badge badge-region">US</span>
+                  <button class="save-btn" type="button" data-save-slug="samsung-odyssey-g8-27-5k-dual-mode" data-save-name="Samsung 27-inch 5K Dual-Mode Odyssey G8" aria-pressed="false" aria-label="Save Samsung 27-inch 5K Dual-Mode Odyssey G8 to saved deals" title="Save to your list">
+                    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 3.25h9a1 1 0 0 1 1 1v12.4a.5.5 0 0 1-.8.4L10 13.7l-4.7 3.35a.5.5 0 0 1-.8-.4V4.25a1 1 0 0 1 1-1Z"/></svg>
+                  </button>
                 </div>
                 <p class="card-kicker">Amazon (US) · via 9to5Toys</p>
                 <h3 class="card-title"><a href="/deals/samsung-odyssey-g8-27-5k-dual-mode">Samsung 27" 5K Dual-Mode Odyssey G8 (G80HF)</a></h3>
@@ -286,7 +314,7 @@
         </div>
 
         <div class="empty-state" id="empty-state" hidden>
-          <p>No matching deals — try clearing filters.</p>
+          <p id="empty-text">No matching deals — try clearing filters.</p>
           <button class="btn btn-ghost" type="button" id="reset-filters">Reset filters</button>
         </div>
       </div>
@@ -375,16 +403,60 @@
       var searchInput = document.getElementById('search-input');
       var count = document.getElementById('results-count');
       var empty = document.getElementById('empty-state');
+      var emptyText = document.getElementById('empty-text');
       var resetBtn = document.getElementById('reset-filters');
+      var saveButtons = Array.prototype.slice.call(document.querySelectorAll('.save-btn'));
+      var savedCount = document.getElementById('saved-count');
       var VIEW_KEY = 'glitchdrop-view';
+      var SAVE_KEY = 'glitchdrop_saved_deals';
       var LABELS = {
         'all': 'All Deals',
         'price-errors': 'Price Errors',
         'pc-tech': 'PC & Tech',
         'monitors': 'Monitors',
-        'appliances': 'Appliances'
+        'appliances': 'Appliances',
+        'saved': 'Saved'
       };
       var state = { category: 'all', region: 'all', sort: 'latest', query: '', view: 'grid' };
+
+      function loadSaved() {
+        try {
+          var raw = localStorage.getItem(SAVE_KEY);
+          var parsed = raw ? JSON.parse(raw) : [];
+          if (Array.isArray(parsed)) {
+            return parsed.filter(function (slug) { return typeof slug === 'string'; });
+          }
+        } catch (e) {}
+        return [];
+      }
+
+      function persistSaved() {
+        try { localStorage.setItem(SAVE_KEY, JSON.stringify(saved)); } catch (e) {}
+      }
+
+      function isSaved(slug) {
+        return saved.indexOf(slug) !== -1;
+      }
+
+      function cardSlug(card) {
+        return card.getAttribute('data-slug') || '';
+      }
+
+      function syncSaveUi() {
+        if (savedCount) savedCount.textContent = String(saved.length);
+        saveButtons.forEach(function (button) {
+          var slug = button.getAttribute('data-save-slug') || '';
+          var name = button.getAttribute('data-save-name') || 'deal';
+          var on = isSaved(slug);
+          button.setAttribute('aria-pressed', on ? 'true' : 'false');
+          button.setAttribute('aria-label', on
+            ? 'Remove ' + name + ' from saved deals'
+            : 'Save ' + name + ' to saved deals');
+          button.setAttribute('title', on ? 'Remove from saved deals' : 'Save to your list');
+        });
+      }
+
+      var saved = loadSaved();
 
       function normalizeCategory(value) {
         if (!value) return 'all';
@@ -399,7 +471,11 @@
 
       function cardMatches(card) {
         var cats = (card.getAttribute('data-category') || '').toLowerCase().split(/\s+/);
-        if (state.category !== 'all' && cats.indexOf(state.category) === -1) return false;
+        if (state.category === 'saved') {
+          if (!isSaved(cardSlug(card))) return false;
+        } else if (state.category !== 'all' && cats.indexOf(state.category) === -1) {
+          return false;
+        }
         var region = (card.getAttribute('data-region') || '').toLowerCase();
         if (state.region !== 'all' && region !== state.region) return false;
         if (state.query) {
@@ -452,6 +528,15 @@
         });
         count.textContent = 'Showing ' + shown + ' of ' + cards.length + ' deals' +
           (state.category === 'all' ? '' : ' · ' + LABELS[state.category]);
+        if (shown === 0) {
+          if (state.category === 'saved') {
+            emptyText.textContent = saved.length === 0
+              ? 'No saved deals yet — tap the bookmark on any deal to save it here.'
+              : 'None of your saved deals match these filters — reset the filters to see all saved deals.';
+          } else {
+            emptyText.textContent = 'No matching deals — try clearing filters.';
+          }
+        }
         empty.hidden = shown !== 0;
         grid.hidden = shown === 0;
         if (updateUrl && window.history && history.replaceState) {
@@ -513,6 +598,20 @@
         searchInput.value = '';
         apply(true);
       });
+
+      saveButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          var slug = button.getAttribute('data-save-slug') || '';
+          if (!slug) return;
+          var index = saved.indexOf(slug);
+          if (index === -1) saved.push(slug);
+          else saved.splice(index, 1);
+          persistSaved();
+          syncSaveUi();
+          apply(false);
+        });
+      });
+      syncSaveUi();
 
       var savedView = null;
       try { savedView = localStorage.getItem(VIEW_KEY); } catch (e) {}
