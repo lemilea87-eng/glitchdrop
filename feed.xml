@@ -5,7 +5,7 @@
     <link>https://deals.lemilealab.cloud/</link>
     <description>Verified price errors and deep tech drops from public deal feeds in the US, UK, EU and Australia. Every deal is checked by hand, dated, and listed with its sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:25:00 +0000</lastBuildDate>
     <atom:link href="https://deals.lemilealab.cloud/feed.xml" rel="self" type="application/rss+xml"/>
 
     <item>
@@ -14,6 +14,22 @@
       <guid isPermaLink="true">https://deals.lemilealab.cloud/guides/how-to-spot-real-amazon-price-errors</guid>
       <pubDate>Thu, 24 Dec 2026 01:12:17 +0000</pubDate>
       <description>Guide: Amazon can cancel a mispriced order before it ships — and its own terms say when a contract is made. A source-checked guide to the signals of a real Amazon price error, the fake 90%-off sales, and a 7-point checklist to run before you check out.</description>
+    </item>
+
+    <item>
+      <title>CamelCamelCamel vs Keepa vs Slickdeals: Which Price Tracker Wins?</title>
+      <link>https://deals.lemilealab.cloud/guides/price-tracking-tools-compared</link>
+      <guid isPermaLink="true">https://deals.lemilealab.cloud/guides/price-tracking-tools-compared</guid>
+      <pubDate>Thu, 24 Dec 2026 03:20:00 +0000</pubDate>
+      <description>Guide: CamelCamelCamel and Keepa chart Amazon listing history; Slickdeals is a community deal feed. Verified free vs paid plans (Keepa Pro €29/month or €290/year), a three-way comparison table, and a workflow that combines all three.</description>
+    </item>
+
+    <item>
+      <title>US, UK, EU &amp; AU Tech Voltage, Plugs &amp; Warranty: Importer’s Guide</title>
+      <link>https://deals.lemilealab.cloud/guides/tech-voltage-plugs-warranty-importing-guide</link>
+      <guid isPermaLink="true">https://deals.lemilealab.cloud/guides/tech-voltage-plugs-warranty-importing-guide</guid>
+      <pubDate>Thu, 24 Dec 2026 03:25:00 +0000</pubDate>
+      <description>Guide: 120 V at 60 Hz in the US, 230 V at 50 Hz in the UK, EU and Australia, 220 V at 60 Hz in Korea. What travels safely, what needs a transformer, who honours the warranty, and the 2025–2026 customs rules.</description>
     </item>
 
     <item>

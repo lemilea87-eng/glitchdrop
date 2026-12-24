@@ -16,6 +16,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 ```
 .
 ├── index.html                  # Home — hero, category filter, deal cards
+├── 404.html                    # Branded 404 page (served with HTTP 404 via not_found_handling)
 ├── styles.css                  # Full stylesheet (light + dark via prefers-color-scheme)
 ├── about.html                  # About GlitchDrop
 ├── contact.html                # Contact (contact@lemilealab.cloud)
@@ -27,7 +28,9 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── lg-instaview-gsxe81pybe-uk-price-error.html
 │   └── samsung-odyssey-g8-27-5k-dual-mode.html
 ├── guides/
-│   └── how-to-spot-real-amazon-price-errors.html
+│   ├── how-to-spot-real-amazon-price-errors.html
+│   ├── price-tracking-tools-compared.html
+│   └── tech-voltage-plugs-warranty-importing-guide.html
 ├── images/
 │   ├── beats-solo-4.jpg                 # Beats Solo 4, Slate Blue (Very product image)
 │   ├── google-nest-wifi-pro-linen.jpg   # Google Nest Wifi Pro 6E, Linen (Best Buy product image)
@@ -36,7 +39,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 ├── robots.txt
 ├── sitemap.xml
 ├── feed.xml                    # RSS 2.0 feed (deals + guides)
-├── wrangler.jsonc              # Cloudflare Workers Static Assets config
+├── wrangler.jsonc              # Cloudflare Workers Static Assets config (serves 404.html on unmatched paths)
 └── README.md
 ```
 
