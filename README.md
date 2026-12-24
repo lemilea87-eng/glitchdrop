@@ -29,8 +29,11 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   └── samsung-odyssey-g8-27-5k-dual-mode.html
 ├── guides/
 │   ├── how-to-spot-real-amazon-price-errors.html
+│   ├── mini-pc-buying-guide-worth-jumping-on.html
 │   ├── price-tracking-tools-compared.html
-│   └── tech-voltage-plugs-warranty-importing-guide.html
+│   ├── refurbished-vs-open-box-vs-new-tech.html
+│   ├── tech-voltage-plugs-warranty-importing-guide.html
+│   └── why-retailers-cancel-price-mistakes.html
 ├── images/
 │   ├── beats-solo-4.jpg                 # Beats Solo 4, Slate Blue (Very product image)
 │   ├── google-nest-wifi-pro-linen.jpg   # Google Nest Wifi Pro 6E, Linen (Best Buy product image)

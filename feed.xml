@@ -5,8 +5,32 @@
     <link>https://deals.lemilealab.cloud/</link>
     <description>Verified price errors and deep tech drops from public deal feeds in the US, UK, EU and Australia. Every deal is checked by hand, dated, and listed with its sources.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:25:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:00:00 +0000</lastBuildDate>
     <atom:link href="https://deals.lemilealab.cloud/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Why Retailers Cancel Price Mistakes (and How to Protect Your Order)</title>
+      <link>https://deals.lemilealab.cloud/guides/why-retailers-cancel-price-mistakes</link>
+      <guid isPermaLink="true">https://deals.lemilealab.cloud/guides/why-retailers-cancel-price-mistakes</guid>
+      <pubDate>Thu, 24 Dec 2026 03:40:00 +0000</pubDate>
+      <description>Guide: Retailers cancel mispriced orders because their terms let them — most contracts form on dispatch, not checkout. What Amazon, Best Buy, Target, Newegg and John Lewis say in their own terms, the “obvious mistake” rule in the UK and EU, how authorization holds work, and a calm checklist to protect your order.</description>
+    </item>
+
+    <item>
+      <title>Mini PC Buying Guide: When a Deal Is Actually Worth Jumping On</title>
+      <link>https://deals.lemilealab.cloud/guides/mini-pc-buying-guide-worth-jumping-on</link>
+      <guid isPermaLink="true">https://deals.lemilealab.cloud/guides/mini-pc-buying-guide-worth-jumping-on</guid>
+      <pubDate>Thu, 24 Dec 2026 03:50:00 +0000</pubDate>
+      <description>Guide: Intel N100/N150 vs Ryzen H/HS and Ryzen AI chips, soldered vs upgradeable RAM, M.2 2280/2242 storage, USB4 and 2.5GbE, barebone and Windows licence traps, cooling and warranty — a spec-checked checklist for mini PC deals.</description>
+    </item>
+
+    <item>
+      <title>Refurbished vs Open-Box vs New: Real Savings vs Hidden Risks</title>
+      <link>https://deals.lemilealab.cloud/guides/refurbished-vs-open-box-vs-new-tech</link>
+      <guid isPermaLink="true">https://deals.lemilealab.cloud/guides/refurbished-vs-open-box-vs-new-tech</guid>
+      <pubDate>Thu, 24 Dec 2026 04:00:00 +0000</pubDate>
+      <description>Guide: What Apple Certified Refurbished, Amazon Renewed, Best Buy Open-Box and eBay Refurbished actually promise — condition grades, battery thresholds, warranty and return periods, plus OLED burn-in, battery and “seller refurbished” risks.</description>
+    </item>
 
     <item>
       <title>How to Spot Real Amazon Price Errors Before Orders Get Canceled</title>
