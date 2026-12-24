@@ -26,6 +26,8 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── google-nest-wifi-pro-6e-best-buy.html
 │   ├── lg-instaview-gsxe81pybe-uk-price-error.html
 │   └── samsung-odyssey-g8-27-5k-dual-mode.html
+├── guides/
+│   └── how-to-spot-real-amazon-price-errors.html
 ├── images/
 │   ├── beats-solo-4.jpg                 # Beats Solo 4, Slate Blue (Very product image)
 │   ├── google-nest-wifi-pro-linen.jpg   # Google Nest Wifi Pro 6E, Linen (Best Buy product image)
@@ -33,6 +35,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   └── samsung-odyssey-g8-5k.jpg        # Samsung Odyssey G8 (9to5Toys / Samsung)
 ├── robots.txt
 ├── sitemap.xml
+├── feed.xml                    # RSS 2.0 feed (deals + guides)
 ├── wrangler.jsonc              # Cloudflare Workers Static Assets config
 └── README.md
 ```
