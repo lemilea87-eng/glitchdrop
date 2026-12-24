@@ -66,7 +66,7 @@ The repository ships `wrangler.jsonc`:
 {
   "name": "glitchdrop",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "." }
+  "assets": { "directory": ".", "not_found_handling": "404-page" }
 }
 ```
 
