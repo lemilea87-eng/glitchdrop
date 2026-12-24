@@ -18,7 +18,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 ├── index.html                  # Home — hero, category filter, deal cards
 ├── styles.css                  # Full stylesheet (light + dark via prefers-color-scheme)
 ├── about.html                  # About GlitchDrop
-├── contact.html                # Contact (lemilea.87@gmail.com)
+├── contact.html                # Contact (contact@lemilealab.cloud)
 ├── privacy.html                # Privacy Policy (includes AdSense/cookie sections)
 ├── disclosure.html             # FTC affiliate disclosure (Amazon Associates etc.)
 ├── deals/
@@ -88,4 +88,4 @@ Deploy with `npx wrangler deploy` (Cloudflare dashboard *Workers & Pages → Cre
 
 - All prices/stock are verified on the date shown on each deal. Price errors can be cancelled by retailers.
 - Affiliate links are disclosed on every page and in `disclosure.html`.
-- Contact: `lemilea.87@gmail.com`
+- Contact: `contact@lemilealab.cloud`
