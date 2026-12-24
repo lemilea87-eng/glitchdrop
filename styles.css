@@ -2224,3 +2224,18 @@ a:hover {
   gap: 10px;
   margin: 22px 0 18px;
 }
+
+/* 5-column comparison table (importing guide) */
+
+.spec-table.table-5col th {
+  width: auto;
+}
+
+.spec-table.table-5col th:first-child {
+  width: 14%;
+}
+
+.spec-table.table-5col td:nth-child(4),
+.spec-table.table-5col td:nth-child(5) {
+  width: 17%;
+}
