@@ -22,10 +22,12 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 ├── privacy.html                # Privacy Policy (includes AdSense/cookie sections)
 ├── disclosure.html             # FTC affiliate disclosure (Amazon Associates etc.)
 ├── deals/
+│   ├── beats-solo-4-very-uk.html
 │   ├── google-nest-wifi-pro-6e-best-buy.html
 │   ├── lg-instaview-gsxe81pybe-uk-price-error.html
 │   └── samsung-odyssey-g8-27-5k-dual-mode.html
 ├── images/
+│   ├── beats-solo-4.jpg                 # Beats Solo 4, Slate Blue (Very product image)
 │   ├── google-nest-wifi-pro-linen.jpg   # Google Nest Wifi Pro 6E, Linen (Best Buy product image)
 │   ├── lg-gsxe81pybe.webp              # LG fridge (transparent, John Lewis product image)
 │   └── samsung-odyssey-g8-5k.jpg        # Samsung Odyssey G8 (9to5Toys / Samsung)
