@@ -28,7 +28,8 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── google-nest-wifi-pro-6e-best-buy.html
 │   ├── lg-instaview-gsxe81pybe-uk-price-error.html
 │   ├── samsung-85-qn70h-neo-qled-tv-au.html
-│   └── samsung-odyssey-g8-27-5k-dual-mode.html
+│   ├── samsung-odyssey-g8-27-5k-dual-mode.html
+│   └── talix-zeta-240w-power-bank.html
 ├── guides/
 │   ├── fake-90-off-third-party-seller-scams.html
 │   ├── how-to-spot-real-amazon-price-errors.html
@@ -43,7 +44,8 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── google-nest-wifi-pro-linen.jpg   # Google Nest Wifi Pro 6E, Linen (Best Buy product image)
 │   ├── lg-gsxe81pybe.webp              # LG fridge (transparent, John Lewis product image)
 │   ├── samsung-85-qn70h.jpg             # Samsung 85" QN70H Neo QLED 2026 (JB Hi-Fi product image)
-│   └── samsung-odyssey-g8-5k.jpg        # Samsung Odyssey G8 (9to5Toys / Samsung)
+│   ├── samsung-odyssey-g8-5k.jpg        # Samsung Odyssey G8 (9to5Toys / Samsung)
+│   └── talix-zeta-240w-power-bank.jpg   # TALIX Zeta 240W power bank (Amazon product image)
 ├── robots.txt
 ├── sitemap.xml
 ├── feed.xml                    # RSS 2.0 feed (deals + guides)
