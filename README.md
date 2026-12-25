@@ -28,6 +28,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── lg-instaview-gsxe81pybe-uk-price-error.html
 │   └── samsung-odyssey-g8-27-5k-dual-mode.html
 ├── guides/
+│   ├── fake-90-off-third-party-seller-scams.html
 │   ├── how-to-spot-real-amazon-price-errors.html
 │   ├── mini-pc-buying-guide-worth-jumping-on.html
 │   ├── price-tracking-tools-compared.html
