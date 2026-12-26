@@ -31,6 +31,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── samsung-odyssey-g8-27-5k-dual-mode.html
 │   └── talix-zeta-240w-power-bank.html
 ├── guides/
+│   ├── dual-mode-4k-5k-gaming-monitors-guide.html
 │   ├── fake-90-off-third-party-seller-scams.html
 │   ├── how-to-spot-real-amazon-price-errors.html
 │   ├── mini-pc-buying-guide-worth-jumping-on.html
