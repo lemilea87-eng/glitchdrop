@@ -23,6 +23,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 ├── privacy.html                # Privacy Policy (includes AdSense/cookie sections)
 ├── disclosure.html             # FTC affiliate disclosure (Amazon Associates etc.)
 ├── deals/
+│   ├── amazon-fire-tv-stick-4k-2026.html
 │   ├── beats-solo-4-very-uk.html
 │   ├── dyson-supersonic-r-curly-coily-au.html
 │   ├── google-nest-wifi-pro-6e-best-buy.html
@@ -42,6 +43,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── tech-voltage-plugs-warranty-importing-guide.html
 │   └── why-retailers-cancel-price-mistakes.html
 ├── images/
+│   ├── amazon-fire-tv-stick-4k-2026.jpg  # Amazon Fire TV Stick 4K (2026, newest model) (Amazon product image)
 │   ├── beats-solo-4.jpg                 # Beats Solo 4, Slate Blue (Very product image)
 │   ├── dyson-supersonic-r-au.jpg        # Dyson Supersonic r Curly+Coily, Ceramic Pink/Rose Gold (Dyson AU product image)
 │   ├── google-nest-wifi-pro-linen.jpg   # Google Nest Wifi Pro 6E, Linen (Best Buy product image)
