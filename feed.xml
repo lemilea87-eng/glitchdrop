@@ -5,8 +5,16 @@
     <link>https://deals.lemilealab.cloud/</link>
     <description>Verified price errors and deep tech drops from public deal feeds in the US, UK, EU and Australia. Every deal is checked by hand, dated, and listed with its sources.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:10:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:15:00 +0000</lastBuildDate>
     <atom:link href="https://deals.lemilealab.cloud/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Import Duty &amp; Shipping on Cross-Border Tech Deals: The 2026 Landed-Cost Guide</title>
+      <link>https://deals.lemilealab.cloud/guides/cross-border-tech-import-duties-shipping-guide</link>
+      <guid isPermaLink="true">https://deals.lemilealab.cloud/guides/cross-border-tech-import-duties-shipping-guide</guid>
+      <pubDate>Sun, 27 Dec 2026 01:15:00 +0000</pubDate>
+      <description>Guide: 2026 landed-cost rules for the US, UK, EU, Australia and South Korea — the end of US de minimis, the EU’s €3 per-item parcel duty and €2 handling fee, the UK £135 line, Australia’s A$1,000 line, Korea’s US$150/US$200 limits and annual customs code, courier brokerage fees, DDP vs DAP, dimensional weight and lithium-battery shipping rules.</description>
+    </item>
 
     <item>
       <title>Samsung 49" Odyssey OLED G95SD Monitor — A$1,249.50 at Samsung Government Store with BOOST12 (Gov.au Only)</title>
