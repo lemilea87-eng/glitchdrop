@@ -24,6 +24,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 ├── disclosure.html             # FTC affiliate disclosure (Amazon Associates etc.)
 ├── deals/
 │   ├── amazon-fire-tv-stick-4k-2026.html
+│   ├── baseus-67w-power-bank-10000mah.html
 │   ├── beats-solo-4-very-uk.html
 │   ├── dyson-supersonic-r-curly-coily-au.html
 │   ├── google-nest-wifi-pro-6e-best-buy.html
@@ -44,6 +45,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   └── why-retailers-cancel-price-mistakes.html
 ├── images/
 │   ├── amazon-fire-tv-stick-4k-2026.jpg  # Amazon Fire TV Stick 4K (2026, newest model) (Amazon product image)
+│   ├── baseus-67w-power-bank.jpg         # Baseus EnerFill FC41 67W 10,000mAh power bank (Amazon product image)
 │   ├── beats-solo-4.jpg                 # Beats Solo 4, Slate Blue (Very product image)
 │   ├── dyson-supersonic-r-au.jpg        # Dyson Supersonic r Curly+Coily, Ceramic Pink/Rose Gold (Dyson AU product image)
 │   ├── google-nest-wifi-pro-linen.jpg   # Google Nest Wifi Pro 6E, Linen (Best Buy product image)
