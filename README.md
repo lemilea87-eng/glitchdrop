@@ -40,6 +40,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── fake-90-off-third-party-seller-scams.html
 │   ├── how-to-spot-real-amazon-price-errors.html
 │   ├── mini-pc-buying-guide-worth-jumping-on.html
+│   ├── price-match-retroactive-adjustment-policies-guide.html
 │   ├── price-tracking-tools-compared.html
 │   ├── refurbished-vs-open-box-vs-new-tech.html
 │   ├── tech-voltage-plugs-warranty-importing-guide.html
