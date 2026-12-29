@@ -32,7 +32,8 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── samsung-85-qn70h-neo-qled-tv-au.html
 │   ├── samsung-odyssey-g8-27-5k-dual-mode.html
 │   ├── samsung-odyssey-oled-g95sd-49-au.html
-│   └── talix-zeta-240w-power-bank.html
+│   ├── talix-zeta-240w-power-bank.html
+│   └── viewsonic-xg2536-25-280hz-ca.html
 ├── guides/
 │   ├── best-time-to-buy-robot-vacuums-espresso-machines.html
 │   ├── cross-border-tech-import-duties-shipping-guide.html
@@ -55,7 +56,8 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── samsung-85-qn70h.jpg             # Samsung 85" QN70H Neo QLED 2026 (JB Hi-Fi product image)
 │   ├── samsung-odyssey-g8-5k.jpg        # Samsung Odyssey G8 (9to5Toys / Samsung)
 │   ├── samsung-odyssey-oled-g95sd-49-au.jpg  # Samsung 49" Odyssey OLED G95SD (Samsung AU product image)
-│   └── talix-zeta-240w-power-bank.jpg   # TALIX Zeta 240W power bank (Amazon product image)
+│   ├── talix-zeta-240w-power-bank.jpg   # TALIX Zeta 240W power bank (Amazon product image)
+│   └── viewsonic-xg2536-25-280hz-ca.jpg  # ViewSonic XG2536 25" 280Hz IPS gaming monitor (Amazon.ca product image)
 ├── robots.txt
 ├── sitemap.xml
 ├── feed.xml                    # RSS 2.0 feed (deals + guides)
@@ -97,7 +99,7 @@ Deploy with `npx wrangler deploy` (Cloudflare dashboard *Workers & Pages → Cre
 - **Card / List view toggle** — persisted in `localStorage` (`glitchdrop-view`).
 - **Sort** — Latest (default), Biggest Discount %, Biggest Savings (`data-savings-usd`), Price: Low to High (`data-price-usd`).
 - **Category chips** — All, Price Errors, PC & Tech, Monitors, Appliances (matched against space-separated `data-category` tokens, also via `?filter=`).
-- **Region filter** — All Regions, US, UK, EU, AU (`data-region`).
+- **Region filter** — All Regions, US, UK, EU, AU, CA (`data-region`).
 - **Live search** — product, brand, retailer and keywords (`data-search` + card text).
 - **Empty state** with a Reset filters button.
 
@@ -105,7 +107,7 @@ Deploy with `npx wrangler deploy` (Cloudflare dashboard *Workers & Pages → Cre
 
 1. Save the product photo to `images/` (local file, ~900–1200px wide; `.webp` or `.jpg`) and copy the image credit into the page caption.
 2. Create `deals/<slug>.html` (copy an existing deal page for structure) and keep the `<!-- AFFILIATE_SCRIPT_SLOT ... -->` comment right before the footer.
-3. Add a matching card to `index.html` with the standard `data-*` attributes: `data-category` (`price-errors`, `pc-tech`, `monitors`, `appliances` — space-separated if several), `data-region` (`uk`, `us`, `eu`, `au`), `data-discount`, `data-savings`, `data-savings-usd`, `data-price`, `data-price-usd`, `data-date`, `data-search`.
+3. Add a matching card to `index.html` with the standard `data-*` attributes: `data-category` (`price-errors`, `pc-tech`, `monitors`, `appliances` — space-separated if several), `data-region` (`uk`, `us`, `eu`, `au`, `ca`), `data-discount`, `data-savings`, `data-savings-usd`, `data-price`, `data-price-usd`, `data-date`, `data-search`.
 4. Outbound retailer links carry `data-deal-link="true" rel="nofollow sponsored noopener noreferrer"` so an affiliate script pasted into the slot can rewrite them.
 5. Add the URL to `sitemap.xml`.
 6. Commit — Cloudflare redeploys automatically.
