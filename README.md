@@ -37,6 +37,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   └── viewsonic-xg2536-25-280hz-ca.html
 ├── guides/
 │   ├── best-time-to-buy-robot-vacuums-espresso-machines.html
+│   ├── coupon-stacking-cashback-portal-tracking-guide.html
 │   ├── cross-border-tech-import-duties-shipping-guide.html
 │   ├── dual-mode-4k-5k-gaming-monitors-guide.html
 │   ├── fake-90-off-third-party-seller-scams.html
