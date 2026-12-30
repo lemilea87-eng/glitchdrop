@@ -33,6 +33,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── samsung-odyssey-g8-27-5k-dual-mode.html
 │   ├── samsung-odyssey-oled-g95sd-49-au.html
 │   ├── shark-powerdetect-robot-vacuum-av2810zeukwh-uk.html
+│   ├── sunlu-ams-heater-10kg-pla-bundle-uk.html
 │   ├── talix-zeta-240w-power-bank.html
 │   └── viewsonic-xg2536-25-280hz-ca.html
 ├── guides/
@@ -59,6 +60,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── samsung-odyssey-g8-5k.jpg        # Samsung Odyssey G8 (9to5Toys / Samsung)
 │   ├── samsung-odyssey-oled-g95sd-49-au.jpg  # Samsung 49" Odyssey OLED G95SD (Samsung AU product image)
 │   ├── shark-powerdetect-robot-vacuum-av2810zeukwh-uk.jpg  # Shark PowerDetect Robot Vacuum & Mop AV2810ZEUKWH (Amazon.co.uk product image)
+│   ├── sunlu-ams-heater-10kg-pla-bundle-uk.jpg  # SUNLU AMS Heater for Bambu Lab AMS Gen 1 (Amazon.co.uk product image)
 │   ├── talix-zeta-240w-power-bank.jpg   # TALIX Zeta 240W power bank (Amazon product image)
 │   └── viewsonic-xg2536-25-280hz-ca.jpg  # ViewSonic XG2536 25" 280Hz IPS gaming monitor (Amazon.ca product image)
 ├── robots.txt
