@@ -41,6 +41,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── coupon-stacking-cashback-portal-tracking-guide.html
 │   ├── cross-border-tech-import-duties-shipping-guide.html
 │   ├── dual-mode-4k-5k-gaming-monitors-guide.html
+│   ├── extended-warranties-credit-card-purchase-protection-guide.html
 │   ├── fake-90-off-third-party-seller-scams.html
 │   ├── how-to-spot-real-amazon-price-errors.html
 │   ├── mini-pc-buying-guide-worth-jumping-on.html
