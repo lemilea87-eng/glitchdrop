@@ -27,6 +27,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── baseus-67w-power-bank-10000mah.html
 │   ├── baseus-w1-4k-window-camera.html
 │   ├── beats-solo-4-very-uk.html
+│   ├── blink-outdoor-4-floodlight-camera-ca.html
 │   ├── dyson-supersonic-r-curly-coily-au.html
 │   ├── google-nest-wifi-pro-6e-best-buy.html
 │   ├── lg-instaview-gsxe81pybe-uk-price-error.html
@@ -57,6 +58,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── baseus-67w-power-bank.jpg         # Baseus EnerFill FC41 67W 10,000mAh power bank (Amazon product image)
 │   ├── baseus-w1-4k-window-camera.jpg    # Baseus W1 4K Window Camera, PrimeSentinel W1 (Amazon product image)
 │   ├── beats-solo-4.jpg                 # Beats Solo 4, Slate Blue (Very product image)
+│   ├── blink-outdoor-4-floodlight-ca.jpg  # Blink Outdoor 4 Floodlight Camera + Sync Module Core (Amazon.ca product image)
 │   ├── dyson-supersonic-r-au.jpg        # Dyson Supersonic r Curly+Coily, Ceramic Pink/Rose Gold (Dyson AU product image)
 │   ├── google-nest-wifi-pro-linen.jpg   # Google Nest Wifi Pro 6E, Linen (Best Buy product image)
 │   ├── lg-gsxe81pybe.webp              # LG fridge (transparent, John Lewis product image)
