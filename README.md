@@ -49,6 +49,7 @@ GlitchDrop is a lightweight, static, editorial-style deal blog in English. It tr
 │   ├── price-match-retroactive-adjustment-policies-guide.html
 │   ├── price-tracking-tools-compared.html
 │   ├── refurbished-vs-open-box-vs-new-tech.html
+│   ├── return-policies-restocking-fees-tech-deals-guide.html
 │   ├── tech-voltage-plugs-warranty-importing-guide.html
 │   └── why-retailers-cancel-price-mistakes.html
 ├── images/
